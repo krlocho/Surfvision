@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Estadísticas{% endblock %}
+{% block nav_stats %}active{% endblock %}
+
+{% block content %}
+<div class="stats-layout">
+    <div class="period-selector">
+        <button onclick="setPeriod('1h')" class="period-btn active" id="btn-1h">1 hora</button>
+        <button onclick="setPeriod('6h')" class="period-btn" id="btn-6h">6 horas</button>
+        <button onclick="setPeriod('24h')" class="period-btn" id="btn-24h">24 horas</button>
+        <button onclick="setPeriod('7d')" class="period-btn" id="btn-7d">7 días</button>
+    </div>
+
+    <div class="summary-cards">
+        <div class="stat-card">
+            <div class="stat-label">Media personas</div>
+            <div class="stat-value" id="summary-avg-surfers">-</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Máx personas</div>
+            <div class="stat-value" id="summary-max-surfers">-</div>
+        </div>
+        <div class="stat-card surf-only">
+            <div class="stat-label">Altura media ola</div>
+            <div class="stat-value" id="summary-avg-wave">-</div>
+        </div>
+        <div class="stat-card surf-only">
+            <div class="stat-label">Altura máx ola</div>
+            <div class="stat-value" id="summary-max-wave">-</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Eventos</div>
+            <div class="stat-value" id="summary-events">-</div>
+        </div>
+    </div>
+
+    <div class="charts-grid">
+        <div class="chart-container">
+            <h3>Personas en el tiempo</h3>
+            <canvas id="chart-surfers"></canvas>
+        </div>
+        <div class="chart-container surf-only">
+            <h3>Altura de ola en el tiempo</h3>
+            <canvas id="chart-waves"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>Personas por hora</h3>
+            <canvas id="chart-hourly"></canvas>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/charts.js?v=4"></script>
+{% endblock %}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vigía de Playa — Presentación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1ea; --ink:#1a1a1a; --soft:#6b6862; --line:rgba(26,26,26,.14);
+    --accent:#e63232; --cool:#2b4c7e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Archivo',system-ui,sans-serif;
+    overflow:hidden;-webkit-font-smoothing:antialiased;
+  }
+  /* barra de progreso */
+  #bar{position:fixed;top:0;left:0;height:4px;background:var(--accent);width:0;z-index:50;transition:width .3s ease}
+  .deck{height:100vh;width:100vw;position:relative}
+  .slide{
+    position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;
+    padding:7vh 9vw;opacity:0;transition:opacity .35s ease;
+  }
+  .slide.on{display:flex;opacity:1;animation:rise .45s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .tag{
+    font-size:.8rem;text-transform:uppercase;letter-spacing:.22em;font-weight:700;
+    color:var(--accent);margin-bottom:1.4rem;display:inline-block
+  }
+  h1{font-family:'Fraunces',serif;font-weight:600;line-height:1.02;letter-spacing:-.02em}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;margin-bottom:1.6rem}
+  .lead{font-size:clamp(1.05rem,1.7vw,1.4rem);color:var(--soft);line-height:1.5;max-width:60ch}
+  hr{border:0;border-top:1px solid var(--line);margin:1.6rem 0}
+  ul{list-style:none;display:flex;flex-direction:column;gap:.7rem;max-width:64ch}
+  li{font-size:clamp(.95rem,1.5vw,1.25rem);line-height:1.4;padding-left:1.6rem;position:relative}
+  li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:2px;background:var(--accent)}
+  li.ok::before{content:"✓";background:none;color:var(--accent);font-weight:700;top:.05em;width:auto;height:auto;border-radius:0}
+  strong{color:var(--accent);font-weight:700}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 2.5rem;max-width:78ch}
+  .grid ul{gap:.55rem}
+  .big{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(3rem,9vw,7rem);line-height:1;letter-spacing:-.03em}
+  .pipe{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.5rem;max-width:80ch}
+  .pipe span{border:1px solid var(--line);border-radius:8px;padding:.5rem .8rem;background:#fcfbf7;font-size:clamp(.8rem,1.2vw,1rem);font-weight:500}
+  .pipe b{color:var(--accent);font-weight:700;margin:0 .1rem}
+  .two{display:grid;grid-template-columns:1.1fr .9fr;gap:3vw;align-items:center}
+  .stat{font-family:'Fraunces',serif;font-size:clamp(2.4rem,6vw,4.5rem);color:var(--accent);line-height:1}
+  .statlbl{font-size:.9rem;color:var(--soft);text-transform:uppercase;letter-spacing:.12em;margin-top:.3rem}
+  .cardrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.5rem}
+  .card{border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;background:#fcfbf7;min-width:180px}
+  .card .t{font-family:'Fraunces',serif;font-size:1.3rem;margin-bottom:.3rem}
+  .card .d{font-size:.9rem;color:var(--soft);line-height:1.4}
+  /* portada */
+  .cover h1{font-size:clamp(3.2rem,11vw,9rem)}
+  .cover .dot{color:var(--accent)}
+  /* footer + nav */
+  footer{position:fixed;bottom:2.4vh;left:9vw;right:9vw;display:flex;justify-content:space-between;
+    font-size:.8rem;color:var(--soft);text-transform:uppercase;letter-spacing:.12em}
+  .hint{position:fixed;bottom:2.4vh;left:50%;transform:translateX(-50%);font-size:.72rem;color:var(--soft);opacity:.6}
+  /* zonas clicables para navegar */
+  .nav{position:fixed;top:0;bottom:0;width:18vw;z-index:40;cursor:pointer}
+  .nav.prev{left:0}.nav.next{right:0}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="deck" id="deck">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <span class="tag">Agente de visión por computador · 2026</span>
+    <h1>VIGÍA<span class="dot">·</span>PLAYA</h1>
+    <p class="lead" style="margin-top:1.4rem">Vigilancia de una webcam de playa <strong>en tiempo real</strong>: detecta y cuenta bañistas, dibuja zonas y avisa de situaciones peligrosas.</p>
+    <hr>
+    <p style="color:var(--soft)">carlocho · Visión por computador</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <span class="tag">El escenario</span>
+    <h2>Seguridad en la playa</h2>
+    <ul>
+      <li>Webcam de playa en directo (YouTube) o clip grabado.</li>
+      <li><strong>Detectar y contar bañistas</strong> en tiempo real.</li>
+      <li>Dibujar <strong>zonas</strong> y avisar cuando hay aforo alto o alguien en una <strong>zona peligrosa</strong>.</li>
+      <li>Nació como detector de surfistas → al medir 8–12 px (límite de YOLO) <strong>pivoté</strong> a bañistas; el modo surf queda conmutable.</li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <span class="tag">Cómo funciona</span>
+    <h2>El pipeline</h2>
+    <div class="pipe">
+      <span>Captura (yt-dlp + OpenCV)</span><b>→</b>
+      <span>Detección (YOLO / SAM)</span><b>→</b>
+      <span>Tracking (ByteTrack)</span><b>→</b>
+      <span>Conteo por zona</span><b>→</b>
+      <span>Reglas / hitos</span><b>→</b>
+      <span>Acciones</span><b>→</b>
+      <span>Panel en vivo + histórico</span>
+    </div>
+    <hr>
+    <p class="lead">Trayectorias, mapa de calor, gráficas y control por Telegram sobre el mismo flujo.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <span class="tag">Rúbrica · obligatorios</span>
+    <h2>Lo que pide el proyecto ✓</h2>
+    <div class="grid">
+      <ul>
+        <li class="ok">Detectar y <strong>contar</strong> personas</li>
+        <li class="ok">Zonas dinámicas <strong>a ratón</strong> + conteo por zona</li>
+        <li class="ok">Hitos → <strong>acciones</strong></li>
+      </ul>
+      <ul>
+        <li class="ok"><strong>Tracking</strong>, patrones, histórico</li>
+        <li class="ok"><strong>GUI en tiempo real</strong></li>
+        <li class="ok">Reglas configurables + <strong>varios modelos</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <span class="tag">Rúbrica · extras</span>
+    <h2>~18 opciones extra implementadas</h2>
+    <div class="grid">
+      <ul>
+        <li class="ok">Reentrenar modelo propio</li>
+        <li class="ok">Varios modelos (local + remoto)</li>
+        <li class="ok">SAM / modelos no vistos en clase</li>
+        <li class="ok">Control por <strong>Telegram</strong></li>
+        <li class="ok">Panel + gráficas (Chart.js)</li>
+        <li class="ok"><strong>Google Sheets</strong> (registro + captura)</li>
+      </ul>
+      <ul>
+        <li class="ok">Captura de evidencia</li>
+        <li class="ok">Localización en tiempo real (/agua)</li>
+        <li class="ok">Descripción de la escena</li>
+        <li class="ok">Trayectorias con color</li>
+        <li class="ok">Mapa de calor</li>
+        <li class="ok">Docker · repo documentado</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <span class="tag">Varios modelos de IA</span>
+    <h2>Uso combinado de modelos</h2>
+    <div class="cardrow">
+      <div class="card"><div class="t">YOLOv8m</div><div class="d">Personas / bañistas (COCO)</div></div>
+      <div class="card"><div class="t">surf_multi</div><div class="d">Surfistas (fine-tune propio)</div></div>
+      <div class="card"><div class="t">FastSAM</div><div class="d">Segmenta el agua → zona de baño</div></div>
+      <div class="card"><div class="t">Gemini</div><div class="d">Descripción de escena (opcional)</div></div>
+    </div>
+    <hr>
+    <p class="lead">Modo <strong>“2 modelos”</strong>: personas (rojo) + surfistas (azul) a la vez. Los surfistas <strong>cuentan y se trackean</strong> como personas.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="two">
+      <div>
+        <span class="tag">Detección · zonas · seguimiento</span>
+        <h2>Ver, contar, seguir</h2>
+        <ul>
+          <li>Zonas dibujadas <strong>con el ratón</strong>, conteo por región.</li>
+          <li><strong>Rastro</strong> por persona (color propio) en las zonas marcadas.</li>
+          <li><strong>Mapa de calor</strong> de las zonas con más actividad.</li>
+        </ul>
+      </div>
+      <div style="text-align:center">
+        <div class="stat">27</div><div class="statlbl">personas / frame</div>
+        <div class="stat" style="color:var(--cool);margin-top:1.4rem">1080p</div><div class="statlbl">tiempo real</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <span class="tag">Hitos → acciones</span>
+    <h2>Cuando pasa algo, actúa</h2>
+    <p class="lead" style="margin-bottom:1.2rem">Regla configurable (umbral · zona · cooldown). Al entrar alguien en una <strong>zona peligrosa</strong>:</p>
+    <div class="cardrow">
+      <div class="card"><div class="t">Telegram</div><div class="d">aviso con foto</div></div>
+      <div class="card"><div class="t">Google Sheets</div><div class="d">fila con hora/zona/conteo</div></div>
+      <div class="card"><div class="t">Evidencia</div><div class="d">captura del frame</div></div>
+      <div class="card"><div class="t">CSV</div><div class="d">fichero de incidencias</div></div>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <span class="tag">Tecnologías</span>
+    <h2>Arquitectura</h2>
+    <div class="grid" style="font-size:.92em">
+      <ul>
+        <li><strong>OpenCV</strong> <span style="color:var(--soft)">— lee los frames del vídeo</span></li>
+        <li><strong>YOLOv8</strong> <span style="color:var(--soft)">— detecta personas y surfistas</span></li>
+        <li><strong>SAHI</strong> <span style="color:var(--soft)">— recupera los pequeños/lejanos</span></li>
+        <li><strong>ByteTrack</strong> <span style="color:var(--soft)">— sigue a cada uno (rastro)</span></li>
+        <li><strong>FastSAM</strong> <span style="color:var(--soft)">— segmenta el agua</span></li>
+      </ul>
+      <ul>
+        <li><strong>FastAPI</strong> + MJPEG/WS <span style="color:var(--soft)">— panel y vídeo en vivo</span></li>
+        <li><strong>Google Sheets</strong> <span style="color:var(--soft)">— registra los hitos</span></li>
+        <li><strong>Chart.js</strong> <span style="color:var(--soft)">— gráficas en tiempo real</span></li>
+        <li><strong>Telegram bot</strong> <span style="color:var(--soft)">— avisos y control</span></li>
+        <li><strong>Docker · RunPod/local</strong> <span style="color:var(--soft)">— despliegue</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <span class="tag">Iteración e ingeniería</span>
+    <h2>Lo que costó (y aprendí)</h2>
+    <ul>
+      <li>Surf a 8–12 px = suelo de detección → <strong>pivote</strong> razonado a bañistas.</li>
+      <li>GPU Blackwell: <strong>torch cu128</strong>; vídeo fluido con <strong>MJPEG</strong>.</li>
+      <li>Crash de FFmpeg en clips <code>.ts</code> → re-codificar a MP4 limpio.</li>
+      <li>Cambio de cámara sin congelar (fuera del <em>event loop</em>).</li>
+      <li><strong>Respaldo local</strong> de toda la app por fiabilidad.</li>
+    </ul>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <span class="tag">Honestidad</span>
+    <h2>Limitaciones y futuro</h2>
+    <ul>
+      <li>Nadadores lejanos (~10 px, solo cabeza): recall imperfecto.</li>
+      <li><code>surf_multi</code> en playa marca a la gente del agua como “surfer” (brilla en cams de surf).</li>
+      <li><strong>Futuro:</strong> fine-tune con dataset de nadadores, servidor MCP, Raspberry Pi con sirena.</li>
+    </ul>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide cover">
+    <span class="tag">Demo en vivo</span>
+    <h1 style="font-size:clamp(2.6rem,8vw,6rem)">Vamos a verlo<span class="dot">.</span></h1>
+    <hr>
+    <p class="lead">Personas + zonas + alerta de zona peligrosa → Telegram & Sheets · modo 2 modelos · mapa de calor.</p>
+    <p style="color:var(--soft);margin-top:1rem">Gracias 🌊</p>
+  </section>
+
+</div>
+
+<footer><span>🌊 Vigía de Playa</span><span id="num">01 / 12</span></footer>
+<div class="hint">← → para navegar</div>
+<div class="nav prev" onclick="go(-1)"></div>
+<div class="nav next" onclick="go(1)"></div>
+
+<script>
+  const slides=[...document.querySelectorAll('.slide')];
+  let i=0;
+  function show(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach((s,k)=>s.classList.toggle('on',k===i));
+    document.getElementById('bar').style.width=((i+1)/slides.length*100)+'%';
+    document.getElementById('num').textContent=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+  }
+  function go(d){show(i+d)}
+  addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')go(1);
+    else if(e.key==='ArrowLeft'||e.key==='PageUp')go(-1);
+    else if(e.key==='Home')show(0);
+    else if(e.key==='End')show(slides.length-1);
+    else if(e.key==='f'||e.key==='F'){if(!document.fullscreenElement)document.documentElement.requestFullscreen();else document.exitFullscreen();}
+  });
+  show(0);
+</script>
+</body>
+</html>

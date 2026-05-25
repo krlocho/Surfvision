@@ -1,0 +1,176 @@
+{% extends "base.html" %}
+{% block title %}Configuración{% endblock %}
+{% block nav_config %}active{% endblock %}
+
+{% block content %}
+<div class="config-layout">
+    <!-- Stream Config -->
+    <section class="config-section">
+        <h2>Vídeo</h2>
+        <div class="config-form">
+            <label>URL de YouTube</label>
+            <input type="text" id="stream-url" placeholder="https://www.youtube.com/watch?v=...">
+            <button onclick="reconnectStream()" class="btn">Reconectar</button>
+        </div>
+        <div id="stream-status"></div>
+    </section>
+
+    <!-- Zones Config -->
+    <section class="config-section">
+        <h2>Zonas</h2>
+        <div id="zones-list"></div>
+        <div class="config-form">
+            <h3>Añadir zona</h3>
+            <label>Nombre</label>
+            <input type="text" id="zone-name" placeholder="zona_baño">
+            <label>Color</label>
+            <input type="color" id="zone-color" value="#E63232">
+            <p class="hint">Lo más cómodo es dibujarla con el ratón en la vista «En vivo». Aquí puedes definirla con coordenadas normalizadas.</p>
+            <label>Polígono (JSON: [[x,y], ...])</label>
+            <textarea id="zone-polygon" rows="3" placeholder='[[0.1,0.2],[0.9,0.2],[0.9,0.5],[0.1,0.5]]'></textarea>
+            <button onclick="addZone()" class="btn">Añadir zona</button>
+        </div>
+    </section>
+
+    <!-- Rules Config -->
+    <section class="config-section">
+        <h2>Reglas</h2>
+        <div id="rules-list"></div>
+        <div class="config-form">
+            <h3>Añadir regla</h3>
+            <label>Nombre</label>
+            <input type="text" id="rule-name" placeholder="aforo_alto">
+            <label>Condición</label>
+            <select id="rule-condition">
+                <option value="surfer_count_gt">Personas: más que</option>
+                <option value="surfer_count_lt">Personas: menos que</option>
+                <option value="wave_height_gt">Altura de ola: más que</option>
+                <option value="wave_height_lt">Altura de ola: menos que</option>
+                <option value="no_waves_for">Sin olas durante (seg)</option>
+                <option value="pattern_detected">Patrón detectado</option>
+            </select>
+            <label>Umbral</label>
+            <input type="number" id="rule-threshold" value="5" step="0.1">
+            <label>Zona (opcional)</label>
+            <input type="text" id="rule-zone" placeholder="zona_baño">
+            <label>Rearme (segundos)</label>
+            <input type="number" id="rule-cooldown" value="300">
+            <label>Acciones</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" value="telegram" class="action-cb"> Telegram</label>
+                <label><input type="checkbox" value="sheets" class="action-cb"> Google Sheets</label>
+                <label><input type="checkbox" value="calendar" class="action-cb"> Calendar</label>
+                <label><input type="checkbox" value="email" class="action-cb"> Email</label>
+                <label><input type="checkbox" value="screenshot" class="action-cb"> Captura</label>
+                <label><input type="checkbox" value="csv" class="action-cb"> CSV</label>
+                <label><input type="checkbox" value="tts" class="action-cb"> Voz (TTS)</label>
+                <label><input type="checkbox" value="db_log" class="action-cb" checked> Base de datos</label>
+            </div>
+            <button onclick="addRule()" class="btn">Añadir regla</button>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+async function loadZones() {
+    const res = await fetch('/api/zones');
+    const json = await res.json();
+    const list = document.getElementById('zones-list');
+    list.innerHTML = json.zones.map(z => `
+        <div class="config-item">
+            <span style="color:${z.color}">&#9632;</span>
+            <strong>${z.name}</strong>
+            <span class="tag">${z.enabled ? 'activa' : 'inactiva'}</span>
+            <button onclick="deleteZone('${z.name}')" class="btn btn-small btn-danger">Borrar</button>
+        </div>
+    `).join('');
+}
+
+async function loadRules() {
+    const res = await fetch('/api/rules');
+    const json = await res.json();
+    const list = document.getElementById('rules-list');
+    list.innerHTML = json.rules.map(r => `
+        <div class="config-item">
+            <strong>${r.name}</strong>:
+            ${r.condition_type} > ${r.threshold}
+            ${r.zone ? `(zona: ${r.zone})` : ''}
+            <span class="tag">${r.enabled ? 'activa' : 'inactiva'}</span>
+            <span class="tag">rearme: ${r.cooldown_seconds}s</span>
+            <span class="tag">acciones: ${r.actions.join(', ')}</span>
+            <button onclick="toggleRule(${r.id}, ${!r.enabled})" class="btn btn-small">
+                ${r.enabled ? 'Desactivar' : 'Activar'}
+            </button>
+            <button onclick="deleteRule(${r.id})" class="btn btn-small btn-danger">Borrar</button>
+        </div>
+    `).join('');
+}
+
+async function addZone() {
+    const name = document.getElementById('zone-name').value;
+    const color = document.getElementById('zone-color').value;
+    const polygon = JSON.parse(document.getElementById('zone-polygon').value);
+    await fetch('/api/zones', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({name, polygon, color, enabled: true}),
+    });
+    loadZones();
+}
+
+async function deleteZone(name) {
+    await fetch(`/api/zones/${name}`, {method: 'DELETE'});
+    loadZones();
+}
+
+async function addRule() {
+    const actions = [...document.querySelectorAll('.action-cb:checked')].map(c => c.value);
+    const body = {
+        name: document.getElementById('rule-name').value,
+        condition_type: document.getElementById('rule-condition').value,
+        threshold: parseFloat(document.getElementById('rule-threshold').value),
+        zone: document.getElementById('rule-zone').value || null,
+        cooldown_seconds: parseInt(document.getElementById('rule-cooldown').value),
+        actions: actions,
+    };
+    await fetch('/api/rules', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(body),
+    });
+    loadRules();
+}
+
+async function toggleRule(id, enabled) {
+    await fetch(`/api/rules/${id}`, {
+        method: 'PUT',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({enabled}),
+    });
+    loadRules();
+}
+
+async function deleteRule(id) {
+    await fetch(`/api/rules/${id}`, {method: 'DELETE'});
+    loadRules();
+}
+
+async function reconnectStream() {
+    const url = document.getElementById('stream-url').value;
+    const res = await fetch('/api/pipeline/reconnect' + (url ? `?url=${encodeURIComponent(url)}` : ''), {method: 'POST'});
+    const json = await res.json();
+    document.getElementById('stream-status').textContent = `Reconectando a ${json.url}...`;
+}
+
+// Load on page init
+loadZones();
+loadRules();
+
+// Load current stream status
+fetch('/api/pipeline/status').then(r => r.json()).then(data => {
+    document.getElementById('stream-url').value = data.stream.youtube_url || '';
+});
+</script>
+{% endblock %}

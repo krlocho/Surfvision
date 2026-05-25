@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}Eventos{% endblock %}
+{% block nav_events %}active{% endblock %}
+
+{% block content %}
+<div class="events-layout">
+    <h2>Registro de eventos</h2>
+    <div class="events-controls">
+        <button onclick="loadEvents()" class="btn">Actualizar</button>
+        <span id="event-count">Cargando...</span>
+    </div>
+
+    <table class="events-table" id="events-table">
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Regla</th>
+                <th>Condición</th>
+                <th>Personas</th>
+                <th class="surf-only">Altura ola</th>
+                <th>Acciones</th>
+                <th>Captura</th>
+            </tr>
+        </thead>
+        <tbody id="events-tbody">
+        </tbody>
+    </table>
+
+    <div class="pagination">
+        <button onclick="prevPage()" id="btn-prev" class="btn" disabled>Anterior</button>
+        <span id="page-info">Página 1</span>
+        <button onclick="nextPage()" id="btn-next" class="btn">Siguiente</button>
+    </div>
+</div>
+
+<div id="screenshot-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img id="modal-image" src="" alt="Captura del evento">
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let currentPage = 0;
+const pageSize = 50;
+
+async function loadEvents() {
+    const res = await fetch(`/api/stats/events?limit=${pageSize}&offset=${currentPage * pageSize}`);
+    const json = await res.json();
+    const tbody = document.getElementById('events-tbody');
+    tbody.innerHTML = '';
+
+    json.data.forEach(event => {
+        const dt = new Date(event.timestamp * 1000);
+        const timeStr = dt.toLocaleString();
+        const actions = event.actions_taken ? JSON.parse(event.actions_taken) : [];
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+            <td>${timeStr}</td>
+            <td><strong>${event.rule_name}</strong></td>
+            <td>${event.condition_type} > ${event.threshold}</td>
+            <td>${event.surfer_count || '-'}</td>
+            <td class="surf-only">${event.wave_height ? event.wave_height.toFixed(1) + 'm' : '-'}</td>
+            <td>${actions.join(', ')}</td>
+            <td>${event.frame_path ?
+                `<a href="#" onclick="showScreenshot('${event.frame_path}')">Ver</a>` : '-'}</td>
+        `;
+        tbody.appendChild(row);
+    });
+
+    document.getElementById('event-count').textContent = `${json.data.length} eventos`;
+    document.getElementById('page-info').textContent = `Página ${currentPage + 1}`;
+    document.getElementById('btn-prev').disabled = currentPage === 0;
+    document.getElementById('btn-next').disabled = json.data.length < pageSize;
+}
+
+function nextPage() { currentPage++; loadEvents(); }
+function prevPage() { if (currentPage > 0) { currentPage--; loadEvents(); } }
+
+function showScreenshot(path) {
+    document.getElementById('modal-image').src = `/saved_frames/${path.split('/').pop()}`;
+    document.getElementById('screenshot-modal').style.display = 'flex';
+}
+
+function closeModal() {
+    document.getElementById('screenshot-modal').style.display = 'none';
+}
+
+loadEvents();
+</script>
+{% endblock %}

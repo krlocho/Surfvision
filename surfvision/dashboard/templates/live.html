@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block title %}Live Stream{% endblock %}
+{% block nav_live %}active{% endblock %}
+
+{% block content %}
+<div class="live-layout">
+    <!-- Stream viewer -->
+    <div class="stream-container">
+        <div class="stream-stage">
+            <img id="stream-img" alt="live stream">
+            <canvas id="stream-canvas" width="1280" height="720"></canvas>
+        </div>
+        <div class="overlay-controls">
+            <button onclick="toggleOverlay('zones')" id="btn-zones" class="overlay-btn active">Zonas</button>
+            <button onclick="toggleOverlay('trajectories')" id="btn-trajectories" class="overlay-btn active">Rastros</button>
+            <button onclick="toggleOverlay('heatmap')" id="btn-heatmap" class="overlay-btn">Mapa de calor</button>
+            <button onclick="toggleOverlay('boxes')" id="btn-boxes" class="overlay-btn active">Cajas</button>
+        </div>
+    </div>
+
+    <!-- Sidebar with real-time stats -->
+    <div class="sidebar">
+        <!-- Scenario selector -->
+        <div class="stat-card stream-card scenario-card">
+            <div class="stat-label">Escenario</div>
+            <select id="scenario-select" class="stream-select"></select>
+            <button id="scenario-switch-btn" class="stream-btn" style="width:100%;margin-top:0.4rem;">Aplicar escenario</button>
+            <div id="scenario-hint" class="stream-current">Cambia stream + modelo + zonas + reglas de golpe.</div>
+        </div>
+
+        <!-- Stream selector -->
+        <div class="stat-card stream-card">
+            <div class="stat-label">Stream</div>
+            <select id="stream-select" class="stream-select"></select>
+            <div class="stream-custom-row">
+                <input id="stream-custom-url" type="text" placeholder="o pega URL YouTube/HLS" class="stream-input">
+                <button id="stream-switch-btn" class="stream-btn">Cambiar</button>
+            </div>
+            <div id="stream-current-url" class="stream-current"></div>
+        </div>
+
+        <!-- Model selector -->
+        <div class="stat-card stream-card">
+            <div class="stat-label">Modelo</div>
+            <select id="model-select" class="stream-select"></select>
+            <button id="model-switch-btn" class="stream-btn" style="width:100%;margin-top:0.4rem;">Cambiar modelo</button>
+            <div id="model-current-info" class="stream-current"></div>
+        </div>
+
+        <!-- Zone drawing -->
+        <div class="stat-card stream-card zone-draw-card">
+            <div class="stat-label">Zonas (dibujar sobre el vídeo)</div>
+            <div class="zone-draw-row">
+                <input type="color" id="zone-color" value="#ff3b30" title="Color de la zona">
+                <button id="zone-draw-btn" class="stream-btn">✏️ Dibujar</button>
+                <button id="zone-save-btn" class="stream-btn" disabled>✓ Guardar</button>
+                <button id="zone-cancel-btn" class="stream-btn" disabled>✕</button>
+            </div>
+            <label class="zone-danger-label">
+                <input type="checkbox" id="zone-danger"> ⚠️ Zona peligrosa (avisar por Telegram al entrar)
+            </label>
+            <button id="zone-sam-btn" class="stream-btn" style="width:100%;margin-top:0.4rem;">🌊 Segmentar agua (SAM)</button>
+            <div id="zone-draw-hint" class="stream-current">Dibuja zonas sobre el vídeo para contar por región.</div>
+            <div id="zone-list" class="zone-list"></div>
+        </div>
+
+        <!-- Spot actual (solo surf) -->
+        <div class="stat-card spot-card surf-only">
+            <div class="stat-label">Spot actual</div>
+            <div class="stat-value spot-name" id="spot-name">Detectando...</div>
+            <div class="spot-location" id="spot-location"></div>
+            <div class="spot-conditions" id="spot-conditions"></div>
+        </div>
+
+        <div class="stat-card stat-hero">
+            <div class="stat-label">Personas</div>
+            <div class="stat-value" id="surfer-count">0</div>
+        </div>
+        <div class="stat-card surf-only">
+            <div class="stat-label">Altura máx. de ola</div>
+            <div class="stat-value" id="wave-height">0.0m</div>
+        </div>
+        <div class="stat-card surf-only">
+            <div class="stat-label">¿Hay olas?</div>
+            <div class="stat-value" id="has-waves">-</div>
+        </div>
+
+        <!-- Olas surfeadas (solo surf) -->
+        <div class="stat-card rides-card surf-only">
+            <div class="stat-label">Olas surfeadas (este spot)</div>
+            <div class="rides-row">
+                <span>Surfeando ahora: <strong id="active-rides">0</strong></span>
+                <span>Total: <strong id="total-rides">0</strong></span>
+            </div>
+        </div>
+
+        <div class="zone-counts" id="zone-counts">
+            <h3>Conteo por zona</h3>
+        </div>
+
+        <div class="scene-description">
+            <h3>Descripción de la escena</h3>
+            <p id="scene-text">Analizando...</p>
+        </div>
+
+        <div class="events-log">
+            <h3>Eventos recientes</h3>
+            <ul id="events-list"></ul>
+        </div>
+
+        <!-- Mini sparkline charts -->
+        <div class="sparkline-container">
+            <h3>Últimos 30 min</h3>
+            <canvas id="sparkline-surfers" width="250" height="80"></canvas>
+            <canvas id="sparkline-waves" width="250" height="80" class="surf-only"></canvas>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/stream.js?v=5"></script>
+{% endblock %}

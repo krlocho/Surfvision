@@ -1,0 +1,591 @@
+timestamp,fecha_hora,regla,condicion,umbral,conteo,zonas,frame_path,escena
+1779713999,2026-05-25 13:59:59,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=3; Rocas=1,,Afluencia moderada: 12 personas. 3 dentro del agua.
+1779714070,2026-05-25 14:01:09,alerta_Rocas,surfer_count_gt,0.0,14,agua_sam=7; Rocas=1,,Afluencia moderada: 14 personas. 7 dentro del agua.
+1779714215,2026-05-25 14:03:34,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=3; Rocas=1,,Afluencia moderada: 13 personas. 3 dentro del agua.
+1779714489,2026-05-25 14:08:08,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=6; Rocas=1,,Afluencia moderada: 13 personas. 6 dentro del agua.
+1779714549,2026-05-25 14:09:08,alerta_Rocas,surfer_count_gt,0.0,15,agua_sam=3; Rocas=1,,Afluencia moderada: 15 personas. 3 dentro del agua.
+1779714816,2026-05-25 14:13:36,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=5; Rocas=1,,Afluencia moderada: 11 personas. 5 dentro del agua.
+1779714887,2026-05-25 14:14:46,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=5; Rocas=1,,Afluencia moderada: 12 personas. 5 dentro del agua.
+1779715059,2026-05-25 14:17:38,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=3; Rocas=1,,Afluencia moderada: 9 personas. 3 dentro del agua.
+1779715320,2026-05-25 14:21:59,alerta_Rocas,surfer_count_gt,0.0,14,agua_sam=4; Rocas=1,,Afluencia moderada: 14 personas. 4 dentro del agua.
+1779715381,2026-05-25 14:23:01,alerta_Rocas,surfer_count_gt,0.0,14,agua_sam=3; Rocas=1,,Afluencia moderada: 14 personas. 3 dentro del agua.
+1779715657,2026-05-25 14:27:36,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=3; Rocas=1,,Afluencia moderada: 11 personas. 3 dentro del agua.
+1779715728,2026-05-25 14:28:48,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=5; Rocas=1,,Afluencia moderada: 10 personas. 5 dentro del agua.
+1779715890,2026-05-25 14:31:30,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=3; Rocas=1,,Afluencia moderada: 10 personas. 3 dentro del agua.
+1779718270,2026-05-25 15:11:09,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=2; Rocas=2,,Afluencia moderada: 11 personas. 2 dentro del agua.
+1779718394,2026-05-25 15:13:14,alerta_Rocas,surfer_count_gt,0.0,5,,,Poca afluencia: 5 personas.
+1779718456,2026-05-25 15:14:15,alerta_Rocas,surfer_count_gt,0.0,4,,,Poca afluencia: 4 personas.
+1779718520,2026-05-25 15:15:19,alerta_Rocas,surfer_count_gt,0.0,8,,,Afluencia moderada: 8 personas.
+1779718606,2026-05-25 15:16:46,alerta_Rocas,surfer_count_gt,0.0,2,,,Poca afluencia: 2 personas.
+1779718668,2026-05-25 15:17:48,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=0,,Afluencia moderada: 10 personas.
+1779718729,2026-05-25 15:18:49,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=0,,Afluencia moderada: 7 personas.
+1779718789,2026-05-25 15:19:49,alerta_Rocas,surfer_count_gt,0.0,6,,,Afluencia moderada: 6 personas.
+1779718850,2026-05-25 15:20:49,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779718913,2026-05-25 15:21:52,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779718975,2026-05-25 15:22:55,alerta_Rocas,surfer_count_gt,0.0,4,,,Poca afluencia: 4 personas.
+1779719038,2026-05-25 15:23:58,alerta_Rocas,surfer_count_gt,0.0,4,,,Poca afluencia: 4 personas.
+1779719101,2026-05-25 15:25:01,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779719865,2026-05-25 15:37:45,alerta_Rocas,surfer_count_gt,0.0,6,,,Afluencia moderada: 6 personas.
+1779719928,2026-05-25 15:38:47,alerta_Rocas,surfer_count_gt,0.0,4,,,Poca afluencia: 4 personas.
+1779719988,2026-05-25 15:39:47,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779720048,2026-05-25 15:40:47,alerta_Rocas,surfer_count_gt,0.0,10,,,Afluencia moderada: 10 personas.
+1779720109,2026-05-25 15:41:48,alerta_Rocas,surfer_count_gt,0.0,10,,,Afluencia moderada: 10 personas.
+1779720170,2026-05-25 15:42:49,alerta_Rocas,surfer_count_gt,0.0,14,,,Afluencia moderada: 14 personas.
+1779720230,2026-05-25 15:43:50,alerta_Rocas,surfer_count_gt,0.0,10,,,Afluencia moderada: 10 personas.
+1779720290,2026-05-25 15:44:50,alerta_Rocas,surfer_count_gt,0.0,15,,,Afluencia moderada: 15 personas.
+1779720352,2026-05-25 15:45:51,alerta_Rocas,surfer_count_gt,0.0,7,,,Afluencia moderada: 7 personas.
+1779720412,2026-05-25 15:46:52,alerta_Rocas,surfer_count_gt,0.0,8,,,Afluencia moderada: 8 personas.
+1779720473,2026-05-25 15:47:52,alerta_Rocas,surfer_count_gt,0.0,13,,,Afluencia moderada: 13 personas.
+1779720533,2026-05-25 15:48:52,alerta_Rocas,surfer_count_gt,0.0,13,,,Afluencia moderada: 13 personas.
+1779720594,2026-05-25 15:49:53,alerta_Rocas,surfer_count_gt,0.0,12,,,Afluencia moderada: 12 personas.
+1779720656,2026-05-25 15:50:55,alerta_Rocas,surfer_count_gt,0.0,8,,,Afluencia moderada: 8 personas.
+1779720716,2026-05-25 15:51:56,alerta_Rocas,surfer_count_gt,0.0,15,,,Afluencia moderada: 15 personas.
+1779720776,2026-05-25 15:52:56,alerta_Rocas,surfer_count_gt,0.0,7,,,Afluencia moderada: 7 personas.
+1779720837,2026-05-25 15:53:57,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779720898,2026-05-25 15:54:57,alerta_Rocas,surfer_count_gt,0.0,14,,,Afluencia moderada: 14 personas.
+1779720958,2026-05-25 15:55:58,alerta_Rocas,surfer_count_gt,0.0,10,,,Afluencia moderada: 10 personas.
+1779721020,2026-05-25 15:56:59,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779721080,2026-05-25 15:57:59,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779721140,2026-05-25 15:59:00,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779721203,2026-05-25 16:00:02,alerta_Rocas,surfer_count_gt,0.0,5,,,Poca afluencia: 5 personas.
+1779721268,2026-05-25 16:01:07,alerta_Rocas,surfer_count_gt,0.0,7,,,Afluencia moderada: 7 personas.
+1779721332,2026-05-25 16:02:11,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779722058,2026-05-25 16:14:18,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779722123,2026-05-25 16:15:22,alerta_Rocas,surfer_count_gt,0.0,6,,,Afluencia moderada: 6 personas.
+1779722184,2026-05-25 16:16:24,alerta_Rocas,surfer_count_gt,0.0,14,,,Afluencia moderada: 14 personas.
+1779722244,2026-05-25 16:17:24,alerta_Rocas,surfer_count_gt,0.0,3,,,Poca afluencia: 3 personas.
+1779722306,2026-05-25 16:18:25,alerta_Rocas,surfer_count_gt,0.0,6,,,Afluencia moderada: 6 personas.
+1779722366,2026-05-25 16:19:25,alerta_Rocas,surfer_count_gt,0.0,5,,,Poca afluencia: 5 personas.
+1779722426,2026-05-25 16:20:26,alerta_Rocas,surfer_count_gt,0.0,11,,,Afluencia moderada: 11 personas.
+1779722486,2026-05-25 16:21:26,alerta_Rocas,surfer_count_gt,0.0,15,,,Afluencia moderada: 15 personas.
+1779722546,2026-05-25 16:22:26,alerta_Rocas,surfer_count_gt,0.0,12,,,Afluencia moderada: 12 personas.
+1779722607,2026-05-25 16:23:27,alerta_Rocas,surfer_count_gt,0.0,13,,,Afluencia moderada: 13 personas.
+1779722667,2026-05-25 16:24:27,alerta_Rocas,surfer_count_gt,0.0,9,,,Afluencia moderada: 9 personas.
+1779722733,2026-05-25 16:25:32,alerta_Rocas,surfer_count_gt,0.0,7,,,Afluencia moderada: 7 personas.
+1779722794,2026-05-25 16:26:34,alerta_Rocas,surfer_count_gt,0.0,4,,,Poca afluencia: 4 personas.
+1779722816,2026-05-25 16:26:56,alerta_peligrosa_1,surfer_count_gt,0.0,4,peligrosa_1=2,,Poca afluencia: 4 personas. ⚠️ 2 en zona peligrosa.
+1779722857,2026-05-25 16:27:36,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779722903,2026-05-25 16:28:23,alerta_peligrosa_1,surfer_count_gt,0.0,5,peligrosa_1=1; agua_sam=0,,Poca afluencia: 5 personas. ⚠️ 1 en zona peligrosa.
+1779722918,2026-05-25 16:28:38,alerta_Rocas,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779722964,2026-05-25 16:29:23,alerta_peligrosa_1,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779722979,2026-05-25 16:29:38,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723024,2026-05-25 16:30:24,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723040,2026-05-25 16:30:39,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723088,2026-05-25 16:31:28,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723101,2026-05-25 16:31:40,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723150,2026-05-25 16:32:29,alerta_peligrosa_1,surfer_count_gt,0.0,5,peligrosa_1=1; agua_sam=2,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723163,2026-05-25 16:32:43,alerta_Rocas,surfer_count_gt,0.0,4,peligrosa_1=0; agua_sam=1,,Poca afluencia: 4 personas. 1 dentro del agua.
+1779723212,2026-05-25 16:33:32,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779723227,2026-05-25 16:33:46,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779723287,2026-05-25 16:34:47,alerta_Rocas,surfer_count_gt,0.0,7,peligrosa_1=0; agua_sam=0,,Afluencia moderada: 7 personas.
+1779723289,2026-05-25 16:34:48,alerta_peligrosa_1,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 7 personas. ⚠️ 1 en zona peligrosa.
+1779723348,2026-05-25 16:35:48,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723350,2026-05-25 16:35:50,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723408,2026-05-25 16:36:48,alerta_Rocas,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723412,2026-05-25 16:36:52,alerta_peligrosa_1,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 7 personas. ⚠️ 1 en zona peligrosa.
+1779723470,2026-05-25 16:37:49,alerta_Rocas,surfer_count_gt,0.0,5,peligrosa_1=0; agua_sam=1,,Poca afluencia: 5 personas. 1 dentro del agua.
+1779723476,2026-05-25 16:37:55,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 10 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723531,2026-05-25 16:38:50,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723536,2026-05-25 16:38:56,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723591,2026-05-25 16:39:51,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=0; agua_sam=4,,Afluencia moderada: 11 personas. 4 dentro del agua.
+1779723601,2026-05-25 16:40:01,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723652,2026-05-25 16:40:52,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723661,2026-05-25 16:41:01,alerta_peligrosa_1,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723712,2026-05-25 16:41:52,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723722,2026-05-25 16:42:02,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723772,2026-05-25 16:42:52,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723782,2026-05-25 16:43:02,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723832,2026-05-25 16:43:52,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723843,2026-05-25 16:44:02,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723893,2026-05-25 16:44:53,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 14 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723905,2026-05-25 16:45:05,alerta_peligrosa_1,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779723954,2026-05-25 16:45:53,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779723965,2026-05-25 16:46:05,alerta_peligrosa_1,surfer_count_gt,0.0,14,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724015,2026-05-25 16:46:54,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724026,2026-05-25 16:47:05,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724075,2026-05-25 16:47:55,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=5,,Afluencia moderada: 14 personas. 5 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724086,2026-05-25 16:48:06,alerta_peligrosa_1,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 13 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724135,2026-05-25 16:48:55,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724146,2026-05-25 16:49:06,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724195,2026-05-25 16:49:55,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724207,2026-05-25 16:50:06,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724256,2026-05-25 16:50:55,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724267,2026-05-25 16:51:06,alerta_peligrosa_1,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=7,,Afluencia moderada: 13 personas. 7 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724316,2026-05-25 16:51:56,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 14 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724327,2026-05-25 16:52:07,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724377,2026-05-25 16:52:56,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=0; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua.
+1779724388,2026-05-25 16:53:07,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724437,2026-05-25 16:53:57,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724448,2026-05-25 16:54:07,alerta_peligrosa_1,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724499,2026-05-25 16:54:58,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724508,2026-05-25 16:55:08,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724559,2026-05-25 16:55:59,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=3; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779724568,2026-05-25 16:56:08,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=3; agua_sam=3,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779724620,2026-05-25 16:57:00,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724633,2026-05-25 16:57:13,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724681,2026-05-25 16:58:00,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724696,2026-05-25 16:58:16,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724741,2026-05-25 16:59:01,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724757,2026-05-25 16:59:17,alerta_peligrosa_1,surfer_count_gt,0.0,18,peligrosa_1=2; agua_sam=3,,Bastante gente: 18 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724802,2026-05-25 17:00:02,alerta_Rocas,surfer_count_gt,0.0,7,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779724818,2026-05-25 17:00:18,alerta_peligrosa_1,surfer_count_gt,0.0,5,peligrosa_1=1; agua_sam=1,,Poca afluencia: 5 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724863,2026-05-25 17:01:03,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724878,2026-05-25 17:01:18,alerta_peligrosa_1,surfer_count_gt,0.0,18,peligrosa_1=1; agua_sam=6,,Bastante gente: 18 personas. 6 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779724924,2026-05-25 17:02:04,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 12 personas. ⚠️ 1 en zona peligrosa.
+1779724940,2026-05-25 17:02:19,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=0,,Afluencia moderada: 12 personas. ⚠️ 2 en zona peligrosa.
+1779724985,2026-05-25 17:03:04,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725000,2026-05-25 17:03:20,alerta_peligrosa_1,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 13 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725046,2026-05-25 17:04:05,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 6 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725061,2026-05-25 17:04:20,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725106,2026-05-25 17:05:05,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=3; agua_sam=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779725121,2026-05-25 17:05:21,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725167,2026-05-25 17:06:06,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=0; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua.
+1779725183,2026-05-25 17:06:23,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725228,2026-05-25 17:07:07,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725245,2026-05-25 17:07:24,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725289,2026-05-25 17:08:08,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 13 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725305,2026-05-25 17:08:24,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725349,2026-05-25 17:09:08,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725366,2026-05-25 17:09:26,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725410,2026-05-25 17:10:09,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725433,2026-05-25 17:10:33,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725470,2026-05-25 17:11:10,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725499,2026-05-25 17:11:39,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725531,2026-05-25 17:12:10,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725559,2026-05-25 17:12:39,alerta_peligrosa_1,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725592,2026-05-25 17:13:11,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 13 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725620,2026-05-25 17:13:40,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725652,2026-05-25 17:14:11,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=2; agua_sam=0,,Afluencia moderada: 8 personas. ⚠️ 2 en zona peligrosa.
+1779725680,2026-05-25 17:14:40,alerta_peligrosa_1,surfer_count_gt,0.0,17,peligrosa_1=1; agua_sam=5,,Bastante gente: 17 personas. 5 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725712,2026-05-25 17:15:11,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=0; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua.
+1779725743,2026-05-25 17:15:42,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 10 personas. ⚠️ 1 en zona peligrosa.
+1779725772,2026-05-25 17:16:12,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725803,2026-05-25 17:16:42,alerta_peligrosa_1,surfer_count_gt,0.0,14,peligrosa_1=2; agua_sam=5,,Afluencia moderada: 14 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779725833,2026-05-25 17:17:12,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725863,2026-05-25 17:17:43,alerta_peligrosa_1,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725894,2026-05-25 17:18:13,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=3; agua_sam=6,,Afluencia moderada: 14 personas. 6 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779725923,2026-05-25 17:18:43,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779725954,2026-05-25 17:19:14,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=0; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua.
+1779725986,2026-05-25 17:19:46,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726015,2026-05-25 17:20:14,alerta_Rocas,surfer_count_gt,0.0,16,peligrosa_1=1; agua_sam=5,,Bastante gente: 16 personas. 5 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726047,2026-05-25 17:20:46,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=4,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726075,2026-05-25 17:21:14,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726107,2026-05-25 17:21:47,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726135,2026-05-25 17:22:14,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726168,2026-05-25 17:22:47,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726195,2026-05-25 17:23:15,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=0; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua.
+1779726228,2026-05-25 17:23:48,alerta_peligrosa_1,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726255,2026-05-25 17:24:15,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726289,2026-05-25 17:24:49,alerta_peligrosa_1,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726315,2026-05-25 17:25:15,alerta_Rocas,surfer_count_gt,0.0,18,peligrosa_1=2; agua_sam=5,,Bastante gente: 18 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726351,2026-05-25 17:25:50,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726376,2026-05-25 17:26:15,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726412,2026-05-25 17:26:51,alerta_peligrosa_1,surfer_count_gt,0.0,7,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726436,2026-05-25 17:27:15,alerta_Rocas,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726472,2026-05-25 17:27:52,alerta_peligrosa_1,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726496,2026-05-25 17:28:16,alerta_Rocas,surfer_count_gt,0.0,16,peligrosa_1=2; agua_sam=3,,Bastante gente: 16 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726533,2026-05-25 17:28:53,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=0,,Afluencia moderada: 12 personas. ⚠️ 2 en zona peligrosa.
+1779726556,2026-05-25 17:29:16,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=0; agua_sam=3,,Afluencia moderada: 8 personas. 3 dentro del agua.
+1779726594,2026-05-25 17:29:54,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=2; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 2 en zona peligrosa.
+1779726617,2026-05-25 17:30:16,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=5,,Afluencia moderada: 13 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726654,2026-05-25 17:30:54,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726678,2026-05-25 17:31:17,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=7,,Afluencia moderada: 13 personas. 7 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726715,2026-05-25 17:31:54,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=3; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779726739,2026-05-25 17:32:18,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726787,2026-05-25 17:33:06,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726800,2026-05-25 17:33:19,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=0; agua_sam=3,,Afluencia moderada: 9 personas. 3 dentro del agua.
+1779726847,2026-05-25 17:34:07,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779726860,2026-05-25 17:34:20,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=0; agua_sam=4,,Afluencia moderada: 14 personas. 4 dentro del agua.
+1779726907,2026-05-25 17:35:07,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=4,,Afluencia moderada: 11 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726921,2026-05-25 17:35:21,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=3; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779726968,2026-05-25 17:36:07,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779726982,2026-05-25 17:36:22,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=3; agua_sam=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779727028,2026-05-25 17:37:08,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727043,2026-05-25 17:37:22,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727090,2026-05-25 17:38:10,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727103,2026-05-25 17:38:23,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727150,2026-05-25 17:39:10,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727164,2026-05-25 17:39:23,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727210,2026-05-25 17:40:10,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727224,2026-05-25 17:40:23,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727271,2026-05-25 17:41:11,alerta_peligrosa_1,surfer_count_gt,0.0,19,peligrosa_1=2; agua_sam=5,,Bastante gente: 19 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727284,2026-05-25 17:41:24,alerta_Rocas,surfer_count_gt,0.0,17,peligrosa_1=1; agua_sam=6,,Bastante gente: 17 personas. 6 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727335,2026-05-25 17:42:15,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727345,2026-05-25 17:42:24,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727396,2026-05-25 17:43:15,alerta_peligrosa_1,surfer_count_gt,0.0,16,peligrosa_1=2; agua_sam=5,,Bastante gente: 16 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727406,2026-05-25 17:43:25,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=5,,Afluencia moderada: 13 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727458,2026-05-25 17:44:17,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727466,2026-05-25 17:44:26,alerta_Rocas,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727518,2026-05-25 17:45:18,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727527,2026-05-25 17:45:26,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=3; agua_sam=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779727588,2026-05-25 17:46:27,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=0; agua_sam=1,,Afluencia moderada: 10 personas. 1 dentro del agua.
+1779727598,2026-05-25 17:46:37,alerta_peligrosa_1,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727648,2026-05-25 17:47:28,alerta_Rocas,surfer_count_gt,0.0,15,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727659,2026-05-25 17:47:38,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727709,2026-05-25 17:48:29,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=2; agua_sam=5,,Afluencia moderada: 14 personas. 5 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727719,2026-05-25 17:48:38,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=2; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727769,2026-05-25 17:49:29,alerta_Rocas,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727779,2026-05-25 17:49:39,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779727830,2026-05-25 17:50:29,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727840,2026-05-25 17:50:40,alerta_peligrosa_1,surfer_count_gt,0.0,9,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727890,2026-05-25 17:51:29,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727901,2026-05-25 17:51:40,alerta_peligrosa_1,surfer_count_gt,0.0,10,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727950,2026-05-25 17:52:30,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779727962,2026-05-25 17:52:41,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779728011,2026-05-25 17:53:30,alerta_Rocas,surfer_count_gt,0.0,13,peligrosa_1=2; agua_sam=1,,Afluencia moderada: 13 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779728022,2026-05-25 17:53:42,alerta_peligrosa_1,surfer_count_gt,0.0,15,peligrosa_1=2; agua_sam=2,,Afluencia moderada: 15 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779728072,2026-05-25 17:54:31,alerta_Rocas,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779728083,2026-05-25 17:54:43,alerta_peligrosa_1,surfer_count_gt,0.0,12,peligrosa_1=1; agua_sam=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779728220,2026-05-25 17:56:59,alerta_Rocas,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779728220,2026-05-25 17:56:59,alerta_peligrosa_1,surfer_count_gt,0.0,14,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779728283,2026-05-25 17:58:02,alerta_Rocas,surfer_count_gt,0.0,5,peligrosa_1=0; agua_sam=1,,Poca afluencia: 5 personas. 1 dentro del agua.
+1779728285,2026-05-25 17:58:04,alerta_peligrosa_1,surfer_count_gt,0.0,11,peligrosa_1=1; agua_sam=3,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779729230,2026-05-25 18:13:49,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779729230,2026-05-25 18:13:49,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779729297,2026-05-25 18:14:56,alerta_Rocas,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779729297,2026-05-25 18:14:56,alerta_peligrosa_1,surfer_count_gt,0.0,6,peligrosa_1=1; agua_sam=0,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779729967,2026-05-25 18:26:07,alerta_Rocas,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779729967,2026-05-25 18:26:07,alerta_peligrosa_1,surfer_count_gt,0.0,8,peligrosa_1=1; agua_sam=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730027,2026-05-25 18:27:07,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=2,,Afluencia moderada: 6 personas. 2 dentro del agua.
+1779730027,2026-05-25 18:27:07,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=2,,Afluencia moderada: 6 personas. 2 dentro del agua.
+1779730088,2026-05-25 18:28:08,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0,,Afluencia moderada: 6 personas. 1 dentro del agua.
+1779730088,2026-05-25 18:28:08,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0,,Afluencia moderada: 6 personas. 1 dentro del agua.
+1779730098,2026-05-25 18:28:17,alerta_peligrosa_2,surfer_count_gt,0.0,5,agua_sam=2; peligrosa_2=1,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730104,2026-05-25 18:28:23,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730149,2026-05-25 18:29:08,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. ⚠️ 1 en zona peligrosa.
+1779730149,2026-05-25 18:29:08,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. ⚠️ 1 en zona peligrosa.
+1779730164,2026-05-25 18:29:24,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730203,2026-05-25 18:30:02,alerta_peligrosa_2,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730210,2026-05-25 18:30:09,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730210,2026-05-25 18:30:09,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730224,2026-05-25 18:30:24,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730272,2026-05-25 18:31:12,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730272,2026-05-25 18:31:12,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730286,2026-05-25 18:31:25,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730286,2026-05-25 18:31:25,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730334,2026-05-25 18:32:13,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730334,2026-05-25 18:32:13,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730348,2026-05-25 18:32:27,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779730348,2026-05-25 18:32:27,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779730395,2026-05-25 18:33:14,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=5,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779730395,2026-05-25 18:33:14,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=5,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779730409,2026-05-25 18:33:29,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779730455,2026-05-25 18:34:14,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730455,2026-05-25 18:34:14,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730470,2026-05-25 18:34:29,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730479,2026-05-25 18:34:39,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779730515,2026-05-25 18:35:14,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=0; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 6 personas.
+1779730515,2026-05-25 18:35:14,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=0; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 6 personas.
+1779730555,2026-05-25 18:35:54,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730575,2026-05-25 18:36:14,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730575,2026-05-25 18:36:14,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730587,2026-05-25 18:36:26,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730615,2026-05-25 18:36:55,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730635,2026-05-25 18:37:15,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730635,2026-05-25 18:37:15,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730658,2026-05-25 18:37:37,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730679,2026-05-25 18:37:58,alerta_peligrosa_3,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730695,2026-05-25 18:38:15,alerta_Rocas,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730695,2026-05-25 18:38:15,alerta_peligrosa_1,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730750,2026-05-25 18:39:09,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730757,2026-05-25 18:39:16,alerta_Rocas,surfer_count_gt,0.0,2,agua_sam=0; peligrosa_2=0; peligrosa_3=0,,Poca afluencia: 2 personas.
+1779730757,2026-05-25 18:39:16,alerta_peligrosa_1,surfer_count_gt,0.0,2,agua_sam=0; peligrosa_2=0; peligrosa_3=0,,Poca afluencia: 2 personas.
+1779730761,2026-05-25 18:39:20,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730810,2026-05-25 18:40:10,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779730818,2026-05-25 18:40:17,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730818,2026-05-25 18:40:17,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730824,2026-05-25 18:40:23,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779730871,2026-05-25 18:41:10,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730879,2026-05-25 18:41:18,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730879,2026-05-25 18:41:18,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730915,2026-05-25 18:41:55,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779730931,2026-05-25 18:42:11,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779730941,2026-05-25 18:42:21,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730941,2026-05-25 18:42:21,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730975,2026-05-25 18:42:55,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=2; peligrosa_3=0,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779730992,2026-05-25 18:43:11,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731002,2026-05-25 18:43:21,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731002,2026-05-25 18:43:21,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731043,2026-05-25 18:44:03,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731053,2026-05-25 18:44:12,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731063,2026-05-25 18:44:22,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731063,2026-05-25 18:44:22,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731113,2026-05-25 18:45:13,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731124,2026-05-25 18:45:24,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731124,2026-05-25 18:45:24,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731167,2026-05-25 18:46:07,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731175,2026-05-25 18:46:14,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731187,2026-05-25 18:46:26,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731187,2026-05-25 18:46:26,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731227,2026-05-25 18:47:07,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=4; peligrosa_2=3; peligrosa_3=1,,Afluencia moderada: 9 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731236,2026-05-25 18:47:16,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731248,2026-05-25 18:47:27,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 10 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731248,2026-05-25 18:47:27,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 10 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731297,2026-05-25 18:48:16,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731308,2026-05-25 18:48:28,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731308,2026-05-25 18:48:28,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731357,2026-05-25 18:49:16,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731366,2026-05-25 18:49:26,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731369,2026-05-25 18:49:28,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731369,2026-05-25 18:49:28,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731429,2026-05-25 18:50:28,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 9 personas. 1 dentro del agua.
+1779731429,2026-05-25 18:50:28,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 9 personas. 1 dentro del agua.
+1779731441,2026-05-25 18:50:41,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731469,2026-05-25 18:51:09,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731489,2026-05-25 18:51:29,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731489,2026-05-25 18:51:29,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731502,2026-05-25 18:51:42,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731605,2026-05-25 18:53:25,alerta_Rocas,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731605,2026-05-25 18:53:25,alerta_peligrosa_1,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731605,2026-05-25 18:53:25,alerta_peligrosa_3,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731666,2026-05-25 18:54:25,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731666,2026-05-25 18:54:25,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731666,2026-05-25 18:54:25,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731726,2026-05-25 18:55:26,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731726,2026-05-25 18:55:26,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731726,2026-05-25 18:55:26,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731726,2026-05-25 18:55:26,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779731786,2026-05-25 18:56:26,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779731786,2026-05-25 18:56:26,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779731786,2026-05-25 18:56:26,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779731788,2026-05-25 18:56:28,alerta_peligrosa_2,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779731848,2026-05-25 18:57:27,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731848,2026-05-25 18:57:27,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731848,2026-05-25 18:57:27,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731856,2026-05-25 18:57:35,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=4; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 13 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731909,2026-05-25 18:58:29,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731909,2026-05-25 18:58:29,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731909,2026-05-25 18:58:29,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731935,2026-05-25 18:58:55,alerta_peligrosa_2,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 6 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779731972,2026-05-25 18:59:31,alerta_Rocas,surfer_count_gt,0.0,4,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Poca afluencia: 4 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731972,2026-05-25 18:59:31,alerta_peligrosa_1,surfer_count_gt,0.0,4,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Poca afluencia: 4 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779731972,2026-05-25 18:59:31,alerta_peligrosa_3,surfer_count_gt,0.0,4,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Poca afluencia: 4 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732033,2026-05-25 19:00:32,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732033,2026-05-25 19:00:32,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732033,2026-05-25 19:00:32,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732068,2026-05-25 19:01:08,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=2; peligrosa_3=1,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732093,2026-05-25 19:01:33,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732093,2026-05-25 19:01:33,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732093,2026-05-25 19:01:33,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779732152,2026-05-25 19:02:32,alerta_peligrosa_2,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732154,2026-05-25 19:02:34,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732154,2026-05-25 19:02:34,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732154,2026-05-25 19:02:34,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732262,2026-05-25 19:04:22,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732262,2026-05-25 19:04:22,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732262,2026-05-25 19:04:22,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732262,2026-05-25 19:04:22,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732388,2026-05-25 19:06:27,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732388,2026-05-25 19:06:27,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732388,2026-05-25 19:06:27,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732448,2026-05-25 19:07:28,alerta_Rocas,surfer_count_gt,0.0,5,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Poca afluencia: 5 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732448,2026-05-25 19:07:28,alerta_peligrosa_1,surfer_count_gt,0.0,5,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Poca afluencia: 5 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732448,2026-05-25 19:07:28,alerta_peligrosa_3,surfer_count_gt,0.0,5,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Poca afluencia: 5 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732509,2026-05-25 19:08:29,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732509,2026-05-25 19:08:29,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732509,2026-05-25 19:08:29,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779732569,2026-05-25 19:09:29,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732569,2026-05-25 19:09:29,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732569,2026-05-25 19:09:29,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779732684,2026-05-25 19:11:24,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. ⚠️ 1 en zona peligrosa.
+1779732684,2026-05-25 19:11:24,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. ⚠️ 1 en zona peligrosa.
+1779732684,2026-05-25 19:11:24,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. ⚠️ 1 en zona peligrosa.
+1779732696,2026-05-25 19:11:35,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779732815,2026-05-25 19:13:34,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779732815,2026-05-25 19:13:34,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779732815,2026-05-25 19:13:34,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779732815,2026-05-25 19:13:34,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779732942,2026-05-25 19:15:42,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 13 personas. 1 dentro del agua.
+1779732942,2026-05-25 19:15:42,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 13 personas. 1 dentro del agua.
+1779733002,2026-05-25 19:16:42,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua.
+1779733002,2026-05-25 19:16:42,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua.
+1779733012,2026-05-25 19:16:52,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733086,2026-05-25 19:18:06,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733086,2026-05-25 19:18:06,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733086,2026-05-25 19:18:06,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733147,2026-05-25 19:19:06,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 10 personas. 2 dentro del agua.
+1779733147,2026-05-25 19:19:06,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 10 personas. 2 dentro del agua.
+1779733149,2026-05-25 19:19:08,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733251,2026-05-25 19:20:51,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733251,2026-05-25 19:20:51,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733251,2026-05-25 19:20:51,alerta_peligrosa_3,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733303,2026-05-25 19:21:42,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733313,2026-05-25 19:21:52,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733313,2026-05-25 19:21:52,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733313,2026-05-25 19:21:52,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733916,2026-05-25 19:31:55,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733916,2026-05-25 19:31:55,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733916,2026-05-25 19:31:55,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779733923,2026-05-25 19:32:02,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779736128,2026-05-25 20:08:47,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736128,2026-05-25 20:08:47,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736128,2026-05-25 20:08:47,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736189,2026-05-25 20:09:49,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736189,2026-05-25 20:09:49,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736189,2026-05-25 20:09:49,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736260,2026-05-25 20:11:00,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736260,2026-05-25 20:11:00,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736260,2026-05-25 20:11:00,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779736321,2026-05-25 20:12:00,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779736321,2026-05-25 20:12:00,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779736321,2026-05-25 20:12:00,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779736374,2026-05-25 20:12:54,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736383,2026-05-25 20:13:02,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736383,2026-05-25 20:13:02,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736383,2026-05-25 20:13:02,alerta_peligrosa_3,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736436,2026-05-25 20:13:55,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779736443,2026-05-25 20:14:02,alerta_Rocas,surfer_count_gt,0.0,13,agua_sam=5; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 13 personas. 5 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736443,2026-05-25 20:14:02,alerta_peligrosa_1,surfer_count_gt,0.0,13,agua_sam=5; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 13 personas. 5 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736443,2026-05-25 20:14:02,alerta_peligrosa_3,surfer_count_gt,0.0,13,agua_sam=5; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 13 personas. 5 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779736518,2026-05-25 20:15:18,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. ⚠️ 2 en zona peligrosa.
+1779736518,2026-05-25 20:15:18,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. ⚠️ 2 en zona peligrosa.
+1779736518,2026-05-25 20:15:18,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. ⚠️ 2 en zona peligrosa.
+1779736522,2026-05-25 20:15:21,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=1; peligrosa_3=5,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 6 en zona peligrosa.
+1779737896,2026-05-25 20:38:16,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779737896,2026-05-25 20:38:16,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779737896,2026-05-25 20:38:16,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779737950,2026-05-25 20:39:10,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779737956,2026-05-25 20:39:16,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779737956,2026-05-25 20:39:16,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779737956,2026-05-25 20:39:16,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738016,2026-05-25 20:40:16,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738018,2026-05-25 20:40:18,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738018,2026-05-25 20:40:18,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738018,2026-05-25 20:40:18,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738080,2026-05-25 20:41:19,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738080,2026-05-25 20:41:19,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738080,2026-05-25 20:41:19,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738086,2026-05-25 20:41:26,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738140,2026-05-25 20:42:20,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738140,2026-05-25 20:42:20,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738140,2026-05-25 20:42:20,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738201,2026-05-25 20:43:20,alerta_Rocas,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738201,2026-05-25 20:43:20,alerta_peligrosa_1,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738201,2026-05-25 20:43:20,alerta_peligrosa_3,surfer_count_gt,0.0,14,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 14 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738221,2026-05-25 20:43:41,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738261,2026-05-25 20:44:21,alerta_Rocas,surfer_count_gt,0.0,15,agua_sam=4; peligrosa_2=2; peligrosa_3=1,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738261,2026-05-25 20:44:21,alerta_peligrosa_1,surfer_count_gt,0.0,15,agua_sam=4; peligrosa_2=2; peligrosa_3=1,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738261,2026-05-25 20:44:21,alerta_peligrosa_3,surfer_count_gt,0.0,15,agua_sam=4; peligrosa_2=2; peligrosa_3=1,,Afluencia moderada: 15 personas. 4 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738282,2026-05-25 20:44:41,alerta_peligrosa_2,surfer_count_gt,0.0,14,agua_sam=3; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 14 personas. 3 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779738322,2026-05-25 20:45:21,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779738322,2026-05-25 20:45:21,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779738322,2026-05-25 20:45:21,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779738384,2026-05-25 20:46:24,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779738384,2026-05-25 20:46:24,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779738384,2026-05-25 20:46:24,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. ⚠️ 3 en zona peligrosa.
+1779738415,2026-05-25 20:46:55,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738445,2026-05-25 20:47:24,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738445,2026-05-25 20:47:24,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738445,2026-05-25 20:47:24,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738505,2026-05-25 20:48:25,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738505,2026-05-25 20:48:25,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738505,2026-05-25 20:48:25,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738522,2026-05-25 20:48:42,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738568,2026-05-25 20:49:27,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 10 personas. 3 dentro del agua.
+1779738568,2026-05-25 20:49:27,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 10 personas. 3 dentro del agua.
+1779738596,2026-05-25 20:49:55,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738607,2026-05-25 20:50:07,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738631,2026-05-25 20:50:30,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738631,2026-05-25 20:50:30,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738657,2026-05-25 20:50:57,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738692,2026-05-25 20:51:31,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 6 personas. 1 dentro del agua.
+1779738692,2026-05-25 20:51:31,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 6 personas. 1 dentro del agua.
+1779738719,2026-05-25 20:51:59,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=0; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 9 personas. ⚠️ 3 en zona peligrosa.
+1779738725,2026-05-25 20:52:05,alerta_peligrosa_2,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779738752,2026-05-25 20:52:32,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779738752,2026-05-25 20:52:32,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779738788,2026-05-25 20:53:08,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738790,2026-05-25 20:53:10,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738814,2026-05-25 20:53:33,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738814,2026-05-25 20:53:33,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738850,2026-05-25 20:54:09,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738864,2026-05-25 20:54:23,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=4; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 4 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779738876,2026-05-25 20:54:36,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738876,2026-05-25 20:54:36,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738920,2026-05-25 20:55:20,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738937,2026-05-25 20:55:36,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779738937,2026-05-25 20:55:36,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. ⚠️ 1 en zona peligrosa.
+1779738984,2026-05-25 20:56:24,alerta_peligrosa_3,surfer_count_gt,0.0,6,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 6 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779738999,2026-05-25 20:56:39,alerta_Rocas,surfer_count_gt,0.0,5,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738999,2026-05-25 20:56:39,alerta_peligrosa_1,surfer_count_gt,0.0,5,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779738999,2026-05-25 20:56:39,alerta_peligrosa_2,surfer_count_gt,0.0,5,agua_sam=2; peligrosa_2=1; peligrosa_3=1,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739045,2026-05-25 20:57:24,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739060,2026-05-25 20:57:40,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739060,2026-05-25 20:57:40,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739068,2026-05-25 20:57:47,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739105,2026-05-25 20:58:25,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739121,2026-05-25 20:58:40,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739121,2026-05-25 20:58:40,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739166,2026-05-25 20:59:25,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739170,2026-05-25 20:59:29,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739182,2026-05-25 20:59:41,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739182,2026-05-25 20:59:41,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739226,2026-05-25 21:00:25,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=3; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779739231,2026-05-25 21:00:30,alerta_peligrosa_2,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739242,2026-05-25 21:00:42,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=5; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 5 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739242,2026-05-25 21:00:42,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=5; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 5 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739287,2026-05-25 21:01:27,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 8 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739303,2026-05-25 21:01:42,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739303,2026-05-25 21:01:42,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739347,2026-05-25 21:02:27,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739359,2026-05-25 21:02:38,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739363,2026-05-25 21:02:43,alerta_Rocas,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739363,2026-05-25 21:02:43,alerta_peligrosa_1,surfer_count_gt,0.0,12,agua_sam=1; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 12 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739424,2026-05-25 21:03:43,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua.
+1779739424,2026-05-25 21:03:43,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 1 dentro del agua.
+1779739430,2026-05-25 21:03:49,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739461,2026-05-25 21:04:20,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 13 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739484,2026-05-25 21:04:43,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739484,2026-05-25 21:04:43,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739490,2026-05-25 21:04:50,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=4; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 12 personas. 4 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739532,2026-05-25 21:05:31,alerta_peligrosa_2,surfer_count_gt,0.0,15,agua_sam=3; peligrosa_2=1; peligrosa_3=0,,Afluencia moderada: 15 personas. 3 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739545,2026-05-25 21:05:44,alerta_Rocas,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 2 dentro del agua.
+1779739545,2026-05-25 21:05:44,alerta_peligrosa_1,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 11 personas. 2 dentro del agua.
+1779739551,2026-05-25 21:05:51,alerta_peligrosa_3,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739606,2026-05-25 21:06:45,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 9 personas. 2 dentro del agua.
+1779739606,2026-05-25 21:06:45,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 9 personas. 2 dentro del agua.
+1779739622,2026-05-25 21:07:02,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739634,2026-05-25 21:07:13,alerta_peligrosa_2,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739667,2026-05-25 21:07:46,alerta_Rocas,surfer_count_gt,0.0,15,agua_sam=5; peligrosa_2=3; peligrosa_3=3,,Afluencia moderada: 15 personas. 5 dentro del agua. ⚠️ 6 en zona peligrosa.
+1779739667,2026-05-25 21:07:46,alerta_peligrosa_1,surfer_count_gt,0.0,15,agua_sam=5; peligrosa_2=3; peligrosa_3=3,,Afluencia moderada: 15 personas. 5 dentro del agua. ⚠️ 6 en zona peligrosa.
+1779739683,2026-05-25 21:08:03,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 11 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739695,2026-05-25 21:08:14,alerta_peligrosa_2,surfer_count_gt,0.0,11,agua_sam=2; peligrosa_2=1; peligrosa_3=3,,Afluencia moderada: 11 personas. 2 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739727,2026-05-25 21:08:47,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739727,2026-05-25 21:08:47,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739743,2026-05-25 21:09:03,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779739756,2026-05-25 21:09:15,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739788,2026-05-25 21:09:48,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739788,2026-05-25 21:09:48,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779739804,2026-05-25 21:10:03,alerta_peligrosa_3,surfer_count_gt,0.0,9,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 9 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739819,2026-05-25 21:10:18,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=3; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 3 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739848,2026-05-25 21:10:48,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. ⚠️ 1 en zona peligrosa.
+1779739848,2026-05-25 21:10:48,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=0; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. ⚠️ 1 en zona peligrosa.
+1779739864,2026-05-25 21:11:03,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739909,2026-05-25 21:11:49,alerta_Rocas,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739909,2026-05-25 21:11:49,alerta_peligrosa_1,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739926,2026-05-25 21:12:06,alerta_peligrosa_3,surfer_count_gt,0.0,5,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Poca afluencia: 5 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739939,2026-05-25 21:12:18,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779739970,2026-05-25 21:12:49,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739970,2026-05-25 21:12:49,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779739987,2026-05-25 21:13:06,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779740031,2026-05-25 21:13:50,alerta_Rocas,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779740031,2026-05-25 21:13:50,alerta_peligrosa_1,surfer_count_gt,0.0,10,agua_sam=3; peligrosa_2=0; peligrosa_3=4,,Afluencia moderada: 10 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779740047,2026-05-25 21:14:07,alerta_peligrosa_3,surfer_count_gt,0.0,12,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 12 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740075,2026-05-25 21:14:34,alerta_peligrosa_2,surfer_count_gt,0.0,10,agua_sam=2; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 10 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740092,2026-05-25 21:14:52,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740092,2026-05-25 21:14:52,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=1; peligrosa_2=1; peligrosa_3=2,,Afluencia moderada: 9 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740109,2026-05-25 21:15:08,alerta_peligrosa_3,surfer_count_gt,0.0,11,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 11 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779740140,2026-05-25 21:15:40,alerta_peligrosa_2,surfer_count_gt,0.0,9,agua_sam=3; peligrosa_2=2; peligrosa_3=2,,Afluencia moderada: 9 personas. 3 dentro del agua. ⚠️ 4 en zona peligrosa.
+1779740153,2026-05-25 21:15:53,alerta_Rocas,surfer_count_gt,0.0,9,agua_sam=4; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 9 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779740153,2026-05-25 21:15:53,alerta_peligrosa_1,surfer_count_gt,0.0,9,agua_sam=4; peligrosa_2=2; peligrosa_3=3,,Afluencia moderada: 9 personas. 4 dentro del agua. ⚠️ 5 en zona peligrosa.
+1779740170,2026-05-25 21:16:09,alerta_peligrosa_3,surfer_count_gt,0.0,7,agua_sam=2; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 7 personas. 2 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740214,2026-05-25 21:16:53,alerta_Rocas,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779740214,2026-05-25 21:16:53,alerta_peligrosa_1,surfer_count_gt,0.0,6,agua_sam=2; peligrosa_2=0; peligrosa_3=2,,Afluencia moderada: 6 personas. 2 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779740230,2026-05-25 21:17:10,alerta_peligrosa_3,surfer_count_gt,0.0,10,agua_sam=1; peligrosa_2=0; peligrosa_3=3,,Afluencia moderada: 10 personas. 1 dentro del agua. ⚠️ 3 en zona peligrosa.
+1779740274,2026-05-25 21:17:54,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779740274,2026-05-25 21:17:54,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779740276,2026-05-25 21:17:55,alerta_peligrosa_2,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=1; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 2 en zona peligrosa.
+1779740290,2026-05-25 21:18:10,alerta_peligrosa_3,surfer_count_gt,0.0,13,agua_sam=2; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 13 personas. 2 dentro del agua. ⚠️ 1 en zona peligrosa.
+1779740344,2026-05-25 21:19:03,alerta_Rocas,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 8 personas. 1 dentro del agua.
+1779740344,2026-05-25 21:19:03,alerta_peligrosa_1,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=0,,Afluencia moderada: 8 personas. 1 dentro del agua.
+1779740358,2026-05-25 21:19:17,alerta_peligrosa_3,surfer_count_gt,0.0,8,agua_sam=1; peligrosa_2=0; peligrosa_3=1,,Afluencia moderada: 8 personas. 1 dentro del agua. ⚠️ 1 en zona peligrosa.

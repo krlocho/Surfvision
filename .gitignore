@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+data/*.db
+saved_frames/
+datasets/
+
+# Pesos de modelos
+*.pt
+*.onnx
+
+# Multimedia y artefactos
+videos/
+frames/
+*.jpg
+*.jpeg
+*.png
+*.log
+
+# Training runs
+runs/
+
+# OS
+.DS_Store
+Thumbs.db

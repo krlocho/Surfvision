@@ -1,0 +1,16 @@
+services:
+  surfvision:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../data:/app/data
+      - ../saved_frames:/app/saved_frames
+      - ../models:/app/models
+    env_file:
+      - ../.env
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigía de Playa - {% block title %}Dashboard{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/main.css?v=4">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-mark">🌊</span>
+            <h1>VIGÍA<span class="brand-accent">·</span>PLAYA</h1>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="nav-link {% block nav_live %}{% endblock %}">En vivo</a>
+            <a href="/stats" class="nav-link {% block nav_stats %}{% endblock %}">Estadísticas</a>
+            <a href="/events" class="nav-link {% block nav_events %}{% endblock %}">Eventos</a>
+            <a href="/config" class="nav-link {% block nav_config %}{% endblock %}">Config</a>
+        </div>
+        <div class="nav-status">
+            <span id="connection-status" class="status-dot disconnected"></span>
+            <span id="status-text">Desconectado</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <script>
+        // Global state
+        window.surfvision = {
+            ws: null,
+            state: {},
+            connected: false,
+        };
+    </script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>
